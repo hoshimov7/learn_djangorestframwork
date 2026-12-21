@@ -1,6 +1,0 @@
-asgiref==3.14.0
--e file:///home/muhammad/Desktop/dev/py/dj/crm
-django==5.2.20
-django-filter==26.2
-djangorestframework==3.18.3
-sqlparse==0.6.1
